@@ -1,46 +1,46 @@
 <p align="center"
 
-![.](https://64.media.tumblr.com/aae510c798847a00b6b345b9bbaca505/17e56c69ffb64f87-13/s1280x1920/4075e97406bc0687838749fa241b575002a24997.pnj)
+![.](https://64.media.tumblr.com/99af3394bb6cc761b5b99b93fa02745d/1289c6994733f1e3-c3/s2048x3072/e02ce1f51f70c128a395cfc9cb3d65d9ab193eca.pnj)
 
 <p align="center"
 
-:33< HALLOW !!!! im indi/avery + other kin names , he/toon or ask fur prns
+hello! im andrew/andy/indi + other kin names, typically he/him but feel free to ask.
 <p align="center"
 
-19 yo genderflux butch sapphillean therian critter ^o^ I AM OPENLY WEIRD CRINGE & FREE !!!1!
+19 yrs old || funny little therian artist, come talk to me! im generally friendly. i promise i dont bite.
 <p align="center"
 
-howlingflame (eclipse x waxwell) enthusiast 
+howlingflame (eclipse x waxwell) enthusiast, multishipper.. though ivandrew fans dni.
 <p align="center"
 
-![.](https://64.media.tumblr.com/8abc0b46a8b14723f9151967b6934644/9fcc7cb0a61c4728-ed/s640x960/7fc699195bedfca7962f5587d04d6a9b76d9bc7f.pnj)
-
-<p align="center"
-  
-very open to cuddles and interactions !! i struggle to hold convos tho so i wont talk fur a long time,,
-<p align="center"
-
-^^^ feel free to c+h me even when im with a friend or multiple friends - i luv cudpiles i giggle n kick my feet
-<p align="center"
-
-i sometimes use nepetas typing quirk ! lmk if this is annoying/unreadable and ill drop it when talking to u :p
+![.](https://64.media.tumblr.com/0e04941e206071e9f25afddb88233190/e53a3b125942a09f-b3/s1280x1920/d46cafe92d7eac13a4c08048cc4c68614f937989.webp)
 
 <p align="center"
   
-![.](https://64.media.tumblr.com/e6c31eedf5c486cdb34a9847551d87c2/3927d24437185892-5b/s100x200/b5ede8a5989191b7432709e9b7c4dd7fdf954433.pnj)
-![.](https://64.media.tumblr.com/6c4b3766f8d07c6b8fc9a6343f353992/188200926fbff539-c5/s100x200/a49a11055eacd8d4d2fa4705e771dcca64a1c817.gifv)
-![.](https://64.media.tumblr.com/3d4e316c2ce77f3bbf8cf0712cdb275d/220640222d137190-9d/s100x200/41dbd86d982e45297c3fbe7637e8b83ae249e296.pnj)
+very open to cuddles, i love cudpiles! im not good at holding up conversations though and im offtab a majority of the time.
+<p align="center"
+
+^^^ no need to ask before c+h, just come up to me!
+<p align="center"
+
+if im feeling more energetic, ill use nepetas typing quirk with a combination of my own. if it bothers you, please let me know! i will drop it.
+
+<p align="center"
+  
+![.](https://64.media.tumblr.com/b6df07402dcdeb5eb00264e2f89ae7fe/3654b6330ac5f457-de/s100x200/6169277c6be17712ed9b41cb8077f8e54c1b9157.pnj)
+![.](https://64.media.tumblr.com/ed34de422a0fe34550ab585882c4234e/3654b6330ac5f457-5d/s100x200/ecbcf001524bea7bc05314ed18cbc2238f3159c4.pnj)
+![.](https://64.media.tumblr.com/e508e0229ec73aa33b7509a444322494/3654b6330ac5f457-66/s100x200/97f4d84b8ce1d80b562e8280778fcc5c296aee63.pnj)
 
 <p align="center"
 
-![.](https://64.media.tumblr.com/021cc22dffa4ae6f263c7db94e73f134/24b0afaa35ef47d4-0c/s250x400/d0c3598d5d47cbf4ee079932b4799d0c8ab029a7.gifv)
-![.](https://64.media.tumblr.com/8041ac5e104f930e055390e347d92cd3/2b548143afef8a86-d0/s250x400/521ca5d63bd9651a5bec34e19fa35d86cb371b77.gifv)
+![.](https://64.media.tumblr.com/07d8144c178e6c61c634d30197659634/235a67f804027d78-03/s250x400/dcc3b3e029146be83c0108a5e844381d7dc9423f.gifv)
+![.](https://64.media.tumblr.com/506b8333fe2f85cb68b0e6b38932d1c3/75494464c738f7df-c7/s250x400/d0578ff1b0d32ae747690b803812964b4b85336c.gifv)
 
 <p align="center"
 
-![.](https://64.media.tumblr.com/93e5c045d32a26f05285c258191ee4f9/45b6028c9474b545-e3/s250x400/f43993bc0fe05b24f22fb8e2a91a4a2c781500db.gifv)
+![.](https://64.media.tumblr.com/145f804ea37c605babb54d41809120dc/0a6aba333ab99892-1f/s500x750/08304d7652965022fb4e67ad2c7c7949bd1c5999.webp)
 
 <p align="center"
 
-verity fans dni bro GO SOMEWHERE
+seriously, ivandrew fans and ivan kins do not interact with me.
 
