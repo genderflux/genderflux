@@ -23,7 +23,7 @@ very open to cuddles, i love cudpiles! im not good at holding up conversations t
 ^^^ no need to ask before c+h, just come up to me!
 <p align="center"
 
-if im feeling more energetic, ill use nepetas typing quirk with a combination of my own. if it bothers you, please let me know! i will drop it.
+if im feeling more energetic, ill use nepetas typing quirk with a combination of my own. if it bothers you, please let me know! i will drop it without problems.
 
 <p align="center"
   
